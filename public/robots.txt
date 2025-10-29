@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://smart.on/sitemap.xml
+
